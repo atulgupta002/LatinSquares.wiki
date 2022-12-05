@@ -1,0 +1,2 @@
+In combinatorics and in experimental design, a Latin square is an n × n array filled with n different symbols, each occurring exactly once in each row and exactly once in each column.
+Here we are using numbers to represent different symbols.
